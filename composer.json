@@ -2,7 +2,7 @@
   "name": "londonelectricaldistributors/craft-uk-electrical-calc",
   "description": "Offline MIT Craft CMS 4 & 5 Twig plugin for SI/IEC electrical physics calculations (Ohm's law, 1P/3P current, power-factor correction, ring continuity, conduit fill, EV cost, and caller-supplied voltage drop & adiabatic sizing).",
   "type": "craft-plugin",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "keywords": [
     "craft",
     "cms",
@@ -40,8 +40,8 @@
   "extra": {
     "name": "UK Electrical Physics Calculator",
     "handle": "uk-electrical-calc",
-    "developer": "London Electrical Distributors",
-    "developerUrl": "https://londonelectricaldistributors.co.uk/",
+    "developer": "Known by One",
+    "developerUrl": "https://knownbyone.com",
     "documentationUrl": "https://londonelectricaldistributors.co.uk/methodology",
     "changelogUrl": "https://raw.githubusercontent.com/TaroSchenker/craft-uk-electrical-calc/main/CHANGELOG.md",
     "hasCpSettings": false,
